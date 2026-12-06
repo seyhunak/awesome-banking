@@ -1055,6 +1055,7 @@ Every section opens with a **domain primer** (the mental model you need), then l
 | Platform | Description |
 |---|---|
 | [Dun & Bradstreet](https://www.dnb.com) ⭐ ☁️ | The global standard for business identity, credit, and ownership data |
+| [Kausate](https://kausate.com) 💰 ☁️ | Real-time company data from official registers worldwide for KYB, via API |
 | [Moody's Orbis (Bureau van Dijk)](https://www.bvdinfo.com) ☁️ | The company-and-ownership database behind corporate KYC |
 | [OpenCorporates](https://opencorporates.com) 🔓 | Open company-registry data for verification and screening |
 | [North Data](https://northdata.com) 🔓 | European company-registry intelligence |
