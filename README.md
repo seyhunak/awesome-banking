@@ -1855,6 +1855,7 @@ Every section opens with a **domain primer** (the mental model you need), then l
 | [IMF Exchange Rate Data](https://www.imf.org) 🆓 | Official exchange rates and international liquidity statistics |
 | [Bank for International Settlements](https://www.bis.org) 🆓 | Triennial central bank survey — the definitive FX volume data |
 | [ECB Exchange Rates](https://www.ecb.europa.eu) 🆓 | Euro reference rates and historical data |
+| [AllRatesToday Central Bank Rates API](https://allratestoday.com/central-bank-rates-api/) ☁️ | Official exchange rates from 141 central banks and 68 tax and customs authorities through one REST API |
 
 ### FX risk management
 
